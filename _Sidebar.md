@@ -6,5 +6,5 @@
 * [Future Plans](https://github.com/JaddotWuzHere/Hydraxia/wiki/Future-Plans)
 
 **Biome List**
-Standard Biomes
 ***
+Standard Biomes
