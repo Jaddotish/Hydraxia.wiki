@@ -1,0 +1,3 @@
+To download the pack properly, go to the releases located at the bottom right corner of the home of the repository. Download the first file underneath the Assets header (the one with the cube next to it), and you will be able to install the pack like normal. 
+
+The process of installing Hydraxia is very similar to how you would normally install a pack (you can find instructions on how to do that [here](https://terra.polydev.org/config/pack-installation.html). However, instead of using the ID `OVERWORLD`, simply replace it with `HYDRAXIA`. 
