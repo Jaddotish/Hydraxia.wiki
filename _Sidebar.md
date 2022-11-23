@@ -29,3 +29,5 @@
 **Cavern Biomes**
 
 **Underground Woodland Biomes**
+
+**Aquatic Biomes**
